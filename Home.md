@@ -2,4 +2,4 @@ Welcome to the LTAW-Practicas wiki!
 
 **Texto en negrita**
 
-![](/home/alumnos/lorenagw/Descargas/Ejercicio2-img1.gif)
+![](https://github.com/lguaygua2020/LTAW-Practicas/blob/main/P0/Ejercicio2-img1.gif?raw=true)
