@@ -1,4 +1,4 @@
-La página principal de esta wiki deberá contener la siguiente información, divida en apartados independientes:
+
 
 * Portada o cabecera general (para saber en qué lugar de la wiki estamos)
 * Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
@@ -12,3 +12,5 @@ La página principal de esta wiki deberá contener la siguiente información, di
 * Enlaces
 * Licencia
 ##
+## CV
+
