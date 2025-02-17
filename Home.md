@@ -13,4 +13,11 @@
 * Licencia
 ##
 ## CV
+Hola! soy Lorena Guaygua y esta es mi wiki para la asignatura LTAW  
+
+**Formación**
+* Bachillerato ciencias tecnológicas  
+* Educación secundaria obligatoria 
+* Grado en Ingeniería en sistemas audiovisuales y multimedia(cursando)
+
 
