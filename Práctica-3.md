@@ -10,7 +10,7 @@ Una vez descargado todo:
 3. Abre un terminal desde la carpeta P3, se puede desde VSCode situando el cursor sobre el archivo y clicando el botón derecho. Aparecerá la opción Open in Integrated Terminal.
 
 4. Instala los siguientes módulos (¡IMPORTANTE!):
-` npm i colors 
-npm i express
-npm i socket.io `
+` npm i colors `
+`npm i express `
+`npm i socket.io `
 5.Para acceder al chat, abre el navegador y escribe lo siguiente: https://localhost:9090/ o http://127.0.0.1:9090/ Esto significa: "Conéctate al puerto 9090 de tu propia máquina".
