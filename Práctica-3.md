@@ -14,3 +14,5 @@ Una vez descargado todo:
 `npm i express `,
 `npm i socket.io `.
 5. Para acceder al chat, abre el navegador y escribe lo siguiente: https://localhost:9090/ o http://127.0.0.1:9090/ Esto significa: "Conéctate al puerto 9090 de tu propia máquina".
+## Mejoras
+Permitir que los usuarios tengan nicknames.
