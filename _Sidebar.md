@@ -1,4 +1,4 @@
-SITUAR ENLACE PAGINA PRINCIPAL 
+[Pagina principal](https://github.com/lguaygua2020/LTAW-Practicas/wiki)
 
 ## Documentación
 * [Practica1](https://github.com/lguaygua2020/LTAW-Practicas/wiki/Pr%C3%A1ctica-1)
