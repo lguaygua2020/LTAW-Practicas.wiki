@@ -1,8 +1,5 @@
 
-
-* Portada o cabecera general (para saber en qué lugar de la wiki estamos)
-
-* Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
+# PÁGINA PRINCIPAL
 
 ## Índice
 * CV
@@ -19,15 +16,13 @@ Hola! soy Lorena Guaygua y esta es mi wiki para la asignatura LTAW
 * Grado en Ingeniería en sistemas audiovisuales y multimedia(cursando)
 
 ## Descripción técnica del equipo
- > Equipo >  CPU|RAM |Sistema Operativo| 
+ Equipo: Equipo de laboratorio 
+
+ Sistema operativo: Linux-Ubunttu
+
 
 ***
 
-|---|---|---| 
-
-|d| | | 
-
-|---|---|---|
 ## Enlaces
 [Grado en ingeniería en sistemas audiovisuales y multimedia](https://www.urjc.es/universidad/calidad/637-ingenieria-en-sistemas-audiovisuales-y-multimedia)
 ## Licencia
